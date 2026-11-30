@@ -1,9 +1,9 @@
 # Basic-Employee-Onboarding-AD-RBAC-
 
 ## Problem Statement
-This project is about a fictional company called Northstar Medical Group, whose Active Directory had become chaotic and disorganized because of mismanagement by previous managed service providers (MSPs). The system lacked structure, and employees were added manually. Permissions were inconsistent: some employees had more access than they needed, while others had less than they should. This created significant security risk and jeopardized the company’s HIPAA compliance.
+This project is about a fictional company called Northstar Medical Group, whose Active Directory had become chaotic and disorganized because of mismanagement by previous managed service providers (MSPs). The system lacked structure, and employees were added manually. Permissions were inconsistent: some employees had more access than they needed, while others had less than they should. This created a significant security risk and jeopardized the company’s HIPAA compliance.
 ## Solution Overview
-I started by creating a proper Active Directory domain, NMG.com. I then created Organizational Units (OUs) for four departments: Finance, HR, IT, and Operations. This structure is important because every user is identified by the department they belong to, which makes it easy to organize users by the work they do. I also created security groups and configured them so that when users are added to their department, they automatically receive access to what that department needs and nothing more
+I started by creating a proper Active Directory domain, NMG.com. I then created Organizational Units (OUs) for four departments: Finance, HR, IT, and Operations. This structure is important because every user is identified by the department they belong to, which makes it easy to organize users by the work they do. I also created security groups and configured them so that when users are added to their department, they automatically receive access to what that department needs and nothing more.
 
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
@@ -12,8 +12,7 @@ I started by creating a proper Active Directory domain, NMG.com. I then created 
 * Windows Server
 * Active Directory Domain Services
 * VirtualBox
-* UTM
-* RBAC
+* RBAC (Role Base Access Control)
 * GitHub
 
 ## Project Timeline
