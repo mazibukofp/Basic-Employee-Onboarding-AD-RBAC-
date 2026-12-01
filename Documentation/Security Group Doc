@@ -1,7 +1,9 @@
 Domain name: NMG.com
 OUs created: Finance, HR, IT, Operations
 Security groups created: Finance-Users, HR-Users, IT-Users, Operations-Users
-Purpose of each OU: We are doing this to bring order in the company and allow departments to safely have employees 
-		    access of their systems and what they need to use it for without interfering with other departments.
-		    we are also doing this for smooth onboarding for managing data for future employee who are coming in and out of the business or changing departments. 
+Purpose of each OU: The Organizational Unit (OU) structure is being implemented to restore order to the Active Directory environment 
+                    and enforce role-based access control (RBAC) in line with the principle of least privilege. Each OU gives a department a logically separated container 
+                    for its user accounts and security groups. This lets departments securely access the systems they need to perform their job functions, with delegated 
+                    administration and permissions scoped to that department.We are also doing this for smooth onboarding for managing data for future employee who are coming 
+                    in and out of the business or changing departments. 
 Date completed: 11/12/2026
