@@ -6,7 +6,7 @@ This project is about a fictional company called Northstar Medical Group, whose 
 I started by creating a proper Active Directory domain, NMG.com. I then created Organizational Units (OUs) for four departments: Finance, HR, IT, and Operations. This structure is important because every user is identified by the department they belong to, which makes it easy to organize users by the work they do. I also created security groups and configured them so that when users are added to their department, they automatically receive access to what that department needs and nothing more.
 
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+(https://www.loom.com/share/6f7af9dc3d15468690f20fe46240e3a0)
 
 ## Tools Used
 * Windows Server
